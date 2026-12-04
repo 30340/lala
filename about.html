@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ประวัติส่วนตัว | Portfolio นายจารุวัฒน์ สังข์ทอง</title>
+  <meta name="description" content="ประวัติส่วนตัว ข้อมูลการศึกษา GPAX และ Statement of Purpose ของนายจารุวัฒน์ สังข์ทอง" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Prompt', 'sans-serif'] } } } };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/10">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-white">Jaruwat<span class="text-indigo-400">.</span>Portfolio</a>
+      <button id="menuBtn" aria-label="เปิดเมนู" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-white/10">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row md:items-center gap-1 absolute md:static top-16 inset-x-0 bg-slate-950 md:bg-transparent p-4 md:p-0 border-b border-white/10 md:border-0 text-sm">
+        <li><a href="index.html" class="block px-4 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-4 py-2 rounded-lg bg-indigo-500/20 text-indigo-300 font-medium">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-4 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-4 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-4 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pt-16">
+    <section class="max-w-6xl mx-auto px-4 py-14">
+      <h1 class="text-3xl md:text-4xl font-bold text-white">ประวัติส่วนตัว</h1>
+      <p class="text-slate-400 mt-2">รู้จักผมให้มากขึ้น — การศึกษา ความตั้งใจ และทักษะ</p>
+
+      <!-- ===== ข้อมูลหลัก + รูป ===== -->
+      <div class="mt-10 grid md:grid-cols-5 gap-10 items-start">
+        <div class="md:col-span-2">
+          <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนหรือรูปถ่ายของคุณ: images/about.jpg -->
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl border border-white/10" />
+          <!-- เปลี่ยนเป็นรูปการเรียนรูปที่ 2: images/about2.jpg -->
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80" alt="ห้องเรียนและการเรียนรู้" class="w-full aspect-video object-cover rounded-2xl border border-white/10 mt-4" />
+        </div>
+
+        <div class="md:col-span-3 space-y-8">
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-6">
+            <h2 class="text-xl font-semibold text-white mb-4">ข้อมูลส่วนตัว</h2>
+            <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+              <div><dt class="text-slate-500">ชื่อ-นามสกุล</dt><dd class="text-slate-200">นายจารุวัฒน์ สังข์ทอง</dd></div>
+              <div><dt class="text-slate-500">ชื่อเล่น</dt><dd class="text-slate-200">[ใส่ชื่อเล่น]</dd></div>
+              <div><dt class="text-slate-500">วันเกิด</dt><dd class="text-slate-200">[วว/ดด/ปปปป]</dd></div>
+              <div><dt class="text-slate-500">ระดับชั้น</dt><dd class="text-slate-200">มัธยมศึกษาปีที่ 6</dd></div>
+            </dl>
+          </div>
+
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-6">
+            <h2 class="text-xl font-semibold text-white mb-4">ข้อมูลการศึกษา</h2>
+            <ol class="relative border-l border-indigo-400/40 ml-2 space-y-6">
+              <li class="ml-6">
+                <span class="absolute -left-1.5 mt-1.5 w-3 h-3 rounded-full bg-indigo-400"></span>
+                <p class="text-white font-medium">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+                <p class="text-sm text-slate-400">ระดับมัธยมศึกษาตอนปลาย · แผนการเรียน วิทย์-คณิต</p>
+              </li>
+              <li class="ml-6">
+                <span class="absolute -left-1.5 mt-1.5 w-3 h-3 rounded-full bg-slate-600"></span>
+                <p class="text-white font-medium">[ชื่อโรงเรียนมัธยมต้น]</p>
+                <p class="text-sm text-slate-400">ระดับมัธยมศึกษาตอนต้น</p>
+              </li>
+            </ol>
+            <div class="mt-6 flex items-center gap-4 bg-indigo-500/10 border border-indigo-400/30 rounded-xl p-4">
+              <div class="text-3xl font-bold text-indigo-300">3.xx</div>
+              <div>
+                <p class="text-white font-medium">เกรดเฉลี่ยสะสม (GPAX)</p>
+                <p class="text-sm text-slate-400">ตัวอย่าง — แก้ตัวเลขให้ตรงกับผลการเรียนจริง</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Statement of Purpose ===== -->
+      <div class="mt-12 bg-gradient-to-br from-slate-900 to-slate-900/40 border border-white/10 rounded-2xl p-6 md:p-8">
+        <h2 class="text-xl font-semibold text-white">Statement of Purpose</h2>
+        <p class="text-sm text-slate-500 mb-4">เหตุผลที่เลือกเรียนในสาขานี้</p>
+        <div class="space-y-4 text-slate-300 leading-relaxed">
+          <p>ผมหลงใหลในการนำเทคโนโลยีมาแก้ปัญหาใกล้ตัว ตั้งแต่การเขียนโปรแกรมเล็ก ๆ เพื่อช่วยจัดตารางอ่านหนังสือ จนถึงการร่วมทำโครงงานวิทยาศาสตร์ ซึ่งทำให้ผมเห็นว่าความรู้ด้านวิศวกรรมสามารถสร้างผลลัพธ์ที่เป็นประโยชน์ต่อผู้คนได้จริง</p>
+          <p>ผมเลือกเรียนคณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์ เพราะต้องการต่อยอดทักษะการคิดเชิงตรรกะและการทำงานเป็นทีม ให้กลายเป็นนักพัฒนาที่สร้างสรรค์นวัตกรรมเพื่อสังคม และพร้อมเรียนรู้สิ่งใหม่อยู่เสมอ</p>
+          <!-- แก้ไขข้อความ Statement of Purpose ให้เป็นเรื่องราวของคุณเอง -->
+        </div>
+      </div>
+
+      <!-- ===== Skills ===== -->
+      <div class="mt-12">
+        <h2 class="text-2xl font-bold text-white mb-6">ทักษะความสามารถ</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">💻</div><p class="text-white font-medium">เขียนโปรแกรม</p><p class="text-xs text-slate-400 mt-1">Python, HTML/CSS, JavaScript</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">🔬</div><p class="text-white font-medium">วิทยาศาสตร์</p><p class="text-xs text-slate-400 mt-1">ทดลอง วิเคราะห์ข้อมูล</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">📐</div><p class="text-white font-medium">คณิตศาสตร์</p><p class="text-xs text-slate-400 mt-1">แก้ปัญหาเชิงตรรกะ</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">🗣️</div><p class="text-white font-medium">ภาษาอังกฤษ</p><p class="text-xs text-slate-400 mt-1">สื่อสาร นำเสนอ</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">🤝</div><p class="text-white font-medium">ทำงานเป็นทีม</p><p class="text-xs text-slate-400 mt-1">ภาวะผู้นำ ประสานงาน</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">🎨</div><p class="text-white font-medium">ออกแบบ</p><p class="text-xs text-slate-400 mt-1">Canva, Figma</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">⏱️</div><p class="text-white font-medium">บริหารเวลา</p><p class="text-xs text-slate-400 mt-1">วางแผนและมีวินัย</p>
+          </div>
+          <div class="bg-slate-900 border border-white/10 rounded-2xl p-5 text-center hover:border-indigo-400/50 transition">
+            <div class="text-3xl mb-2">📚</div><p class="text-white font-medium">ค้นคว้าด้วยตนเอง</p><p class="text-xs text-slate-400 mt-1">เรียนรู้ได้อย่างต่อเนื่อง</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="border-t border-white/10 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-slate-500">
+      <p>© 2026 นายจารุวัฒน์ สังข์ทอง · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+      <div class="flex gap-4">
+        <a href="about.html" class="hover:text-white">ประวัติ</a>
+        <a href="projects.html" class="hover:text-white">ผลงาน</a>
+        <a href="contact.html" class="hover:text-white">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('menu').classList.toggle('hidden'));
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#1e293b"/><text x="50%" y="50%" fill="#94a3b8" font-size="28" text-anchor="middle">Image</text></svg>');
+    document.querySelectorAll('img').forEach(i => i.addEventListener('error', () => { i.src = FALLBACK; }, { once: true }));
+  </script>
+</body>
+</html>
